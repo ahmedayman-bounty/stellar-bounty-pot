@@ -18,12 +18,12 @@ transaction you can open on stellar.expert:
 | Upload the contract wasm | `dc24f69ba63c8e5bd6d1ee037d99ac441a26e9794a8217714b672b6c153b1f3e` |
 | Deploy the contract | `12bcb2f81cf2fd9aefa22d64e05892ad01bed0137b22eeefa1d1f983482f2754` |
 | Init with the XLM asset contract | `ecc6fa827199349169dee57b09dc7ad146bba64d12fd53348c4be9a31433b3f8` |
-| Open pot 1, 50 XLM escrowed | `7428860192a56bd1b50463370021e419c663db11ea8d991ba1ad961acf78a576` |
+| Open pot 1, 500 XLM escrowed | `7428860192a56bd1b50463370021e419c663db11ea8d991ba1ad961acf78a576` |
 | Hunter submits finding 0 | `d57bc062b2077435c2014002f5b751551c654116662a5636701fe75a226b355d` |
 | Poster accepts finding 0 | `c8b74cf27e44c7b88167ac918950f60bf58fc706a14bcf1f3bb15d7508069210` |
-| Hunter claims 10 XLM | `7efdd37c0192ea460ce132818828dddcdcc8d91167a79424de731582af01c4f2` |
+| Hunter claims 100 XLM | `7efdd37c0192ea460ce132818828dddcdcc8d91167a79424de731582af01c4f2` |
 
-After that run the contract reports pot 1 with a budget of 40 XLM, 10 XLM claimed,
+After that run the contract reports pot 1 with a budget of 400 XLM, 100 XLM claimed,
 and one finding marked accepted and claimed. `deploy.json` holds the same facts in
 machine readable form.
 

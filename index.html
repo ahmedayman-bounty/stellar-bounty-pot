@@ -153,7 +153,7 @@
 
   <section id="proof" class="wrap">
     <div class="sec-head"><h2>On-chain proof</h2></div>
-    <p class="lede" style="margin-bottom:24px;font-size:15.5px">The contract is live on Stellar testnet at <span class="mono">CC3SHH2CVZXUJSTNRGR2OVQ3HCGXWH64BOZF5MSKTS44ADUEBBON6W7M</span>. Seven transactions ran it end to end: the wasm upload, the deploy, init, a 50 XLM pot opened, a finding submitted, that finding accepted, and the hunter claiming 10 XLM.</p>
+    <p class="lede" style="margin-bottom:24px;font-size:15.5px">The contract is live on Stellar testnet at <span class="mono">CC3SHH2CVZXUJSTNRGR2OVQ3HCGXWH64BOZF5MSKTS44ADUEBBON6W7M</span>. Seven transactions ran it end to end: the wasm upload, the deploy, init, a 500 XLM pot opened, a finding submitted, that finding accepted, and the hunter claiming 100 XLM.</p>
     <div class="txs" id="tx-list"></div>
   </section>
 
@@ -164,7 +164,7 @@
 STELLAR_CLI_VERSION=30.0.0 cargo test
 STELLAR_CLI_VERSION=30.0.0 cargo build --target wasm32v1-none --release
 
-<span class="c"># open a pot with 50 XLM of escrow, paying 10 XLM per accepted finding</span>
+<span class="c"># open a pot with 500 XLM of escrow, paying 100 XLM per accepted finding</span>
 stellar contract invoke --id $CONTRACT --source $POSTER --network testnet \
   -- open --poster $POSTER --title "audit the escrow contract" \
   --reward 1000000000 --escrow 5000000000 --deadline 1798173930
@@ -200,10 +200,10 @@ const TXS = [
   ["Upload wasm", "dc24f69ba63c8e5bd6d1ee037d99ac441a26e9794a8217714b672b6c153b1f3e"],
   ["Deploy contract", "12bcb2f81cf2fd9aefa22d64e05892ad01bed0137b22eeefa1d1f983482f2754"],
   ["Init with XLM asset", "ecc6fa827199349169dee57b09dc7ad146bba64d12fd53348c4be9a31433b3f8"],
-  ["Open pot 1, 50 XLM escrowed", "7428860192a56bd1b50463370021e419c663db11ea8d991ba1ad961acf78a576"],
+  ["Open pot 1, 500 XLM escrowed", "7428860192a56bd1b50463370021e419c663db11ea8d991ba1ad961acf78a576"],
   ["Submit finding 0", "d57bc062b2077435c2014002f5b751551c654116662a5636701fe75a226b355d"],
   ["Accept finding 0", "c8b74cf27e44c7b88167ac918950f60bf58fc706a14bcf1f3bb15d7508069210"],
-  ["Hunter claims 10 XLM", "7efdd37c0192ea460ce132818828dddcdcc8d91167a79424de731582af01c4f2"]
+  ["Hunter claims 100 XLM", "7efdd37c0192ea460ce132818828dddcdcc8d91167a79424de731582af01c4f2"]
 ];
 
 // Snapshot of pot 1 as the contract reported it on 18 Dec 2026, used only if
@@ -211,7 +211,7 @@ const TXS = [
 const SNAPSHOT = {
   at: "2026-12-18",
   pots: [{
-    id: 1, title: "audit the escrow contract", reward: 10, budget: 40, paid: 0, claimed: 10,
+    id: 1, title: "audit the escrow contract", reward: 100, budget: 400, paid: 0, claimed: 100,
     deadline: 1798173930, status: "open", poster: SOURCE,
     findings: [{ uri: "ipfs://bafy-example-report", hash: "sha256:9f2b", accepted: true, claimed: true }]
   }]
