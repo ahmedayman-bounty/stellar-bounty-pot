@@ -87,18 +87,18 @@ Six tests run against the contract with the Soroban test environment:
 
 ## Deploy and exercise it
 
-`scripts/demo.js` does everything: it funds a poster and a hunter through friendbot,
+`demo.js` does everything: it funds a poster and a hunter through friendbot,
 uploads the wasm, deploys the contract, initialises it with the native XLM asset
 contract, opens a pot, submits a finding, accepts it and claims it.
 
 ```
 npm install
-node scripts/demo.js
+node demo.js
 ```
 
 ## Read it from a browser
 
-The app in `app/index.html` reads the contract over the Stellar RPC with the
+The app in `index.html` reads the contract over the Stellar RPC with the
 official SDK and renders the pots, their budgets and their findings. If the RPC
 cannot be reached it shows the last state it read and labels it as a snapshot.
 
